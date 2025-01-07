@@ -22,7 +22,7 @@ export default function StudentJobsGuide() {
     <div className="min-h-screen bg-gray-50 py-6 sm:py-12 px-2 sm:px-4">
       <div className="max-w-4xl mx-auto">
         <header className="text-center mb-8 sm:mb-12">
-          <h1 className="text-3xl sm:text-4xl font-bold mb-3 sm:mb-4 px-2">Studentenjobs Guide 2024</h1>
+          <h1 className="text-3xl sm:text-4xl font-bold mb-3 sm:mb-4 px-2">Studentenjobs Guide 2025</h1>
           <p className="text-base sm:text-lg text-gray-600 px-4">Kombinationen aus Werkstudent, Minijob & Kurzfristige Beschäftigung</p>
         </header>
 
